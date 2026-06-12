@@ -1,0 +1,183 @@
+.App {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #071b2a;
+  text-align: center;
+}
+
+.pagina-moda {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.moda-header {
+  min-height: 110px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: #ffffff;
+  border-bottom: 4px solid #0b82b4;
+}
+
+.moda-header__logo img {
+  width: 210px;
+  display: block;
+}
+
+.moda-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 34px;
+  flex-wrap: wrap;
+}
+
+.moda-nav a {
+  color: #071b2a;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0;
+}
+
+.moda-hero,
+.experiencia {
+  min-height: 380px;
+  display: grid;
+  place-items: center;
+  background-color: #071823;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.moda-hero__overlay,
+.experiencia__overlay {
+  width: min(92vw, 850px);
+  padding: 40px 20px;
+}
+
+.moda-hero h1,
+.experiencia h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 34px;
+  line-height: 1.18;
+  font-weight: 800;
+  text-shadow: 0 3px 4px rgba(0, 0, 0, 0.8);
+}
+
+.botones {
+  padding: 38px 24px 28px;
+  background: #ffffff;
+}
+
+.botones__grid {
+  width: min(92vw, 900px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 58px;
+}
+
+.boton-card {
+  margin: 0;
+  aspect-ratio: 1 / 1;
+  border: 3px solid #0d83b1;
+  background: #eef4f5;
+  overflow: hidden;
+}
+
+.boton-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.experiencia {
+  min-height: 300px;
+}
+
+.experiencia h2 {
+  font-size: 38px;
+}
+
+.moda-footer {
+  min-height: 150px;
+  padding: 22px 11%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  background: #001522;
+  color: #ffffff;
+  border-top: 4px solid #ffffff;
+}
+
+.moda-footer img {
+  width: 115px;
+  height: 115px;
+  object-fit: contain;
+}
+
+.moda-footer address {
+  margin: 0;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .moda-header {
+    padding: 18px 24px;
+    flex-direction: column;
+  }
+
+  .moda-nav {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .botones__grid {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .moda-header__logo img {
+    width: 180px;
+  }
+
+  .moda-nav a {
+    font-size: 14px;
+  }
+
+  .moda-hero,
+  .experiencia {
+    min-height: 300px;
+  }
+
+  .moda-hero h1,
+  .experiencia h2 {
+    font-size: 26px;
+  }
+
+  .botones__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .moda-footer {
+    padding: 24px;
+    flex-direction: column;
+  }
+
+  .moda-footer img {
+    width: 90px;
+    height: 90px;
+  }
+}
